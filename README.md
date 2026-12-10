@@ -2,7 +2,7 @@
 
 **Does a protein language model that has never seen a fitness measurement predict real mutation effects anyway?**
 
-This project reproduces a current technique from computational protein engineering — zero-shot variant effect prediction with a protein language model (Meier et al. 2021, NeurIPS, *"Language models enable zero-shot prediction of the effects of mutations on protein function"*) — and tests it against a real, published, wet-lab dataset: the GB1 combinatorial mutagenesis fitness landscape (Wu et al. 2016, *eLife*; ~8,700 variants spanning wild type through quadruple mutants), redistributed via the [FLIP benchmark](https://github.com/J-SNACKKB/FLIP).
+This project reproduces a current technique from computational protein engineering, zero-shot variant effect prediction with a protein language model (Meier et al. 2021, NeurIPS, *"Language models enable zero-shot prediction of the effects of mutations on protein function"*) — and tests it against a real, published, wet-lab dataset: the GB1 combinatorial mutagenesis fitness landscape (Wu et al. 2016, *eLife*; ~8,700 variants spanning wild type through quadruple mutants), redistributed via the [FLIP benchmark](https://github.com/J-SNACKKB/FLIP).
 
 No training happens anywhere in the scoring step. ESM-2 is only ever asked "what amino acid is most likely to go here, given the rest of the sequence?" — a task it learned from ~65 million natural protein sequences, with no concept of "fitness" at all. The question this project answers is whether that purely sequence-based, self-supervised knowledge happens to line up with real experimental measurements of protein function.
 
